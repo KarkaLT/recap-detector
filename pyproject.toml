@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=82.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recap-detector"
+version = "0.1.0"
+description = "Detect recap ranges in episodic video files."
+requires-python = ">=3.14"
+dependencies = [
+    "numpy",
+    "Pillow",
+    "easyocr",
+    "ffmpeg-python",
+    "srt",
+]
+
+[project.scripts]
+detect-recap = "recap_detector.cli:main"
+
+[tool.setuptools]
+packages = ["recap_detector"]
